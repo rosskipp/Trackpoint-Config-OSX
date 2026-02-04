@@ -7,7 +7,7 @@
 int main()
 {
 	const uint16_t vendor_id = 0x17EF;
-	const uint16_t product_ids[] = {0x6048, 0x60E1};
+	const uint16_t product_ids[] = {0x6047, 0x6048, 0x60E1};
 
 	if (hid_init()) {
 		return -1;
